@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>産地直奏 うまいものコンサート'27｜開催案内</title>
+<meta name="description" content="産地直奏 うまいものコンサート'27 の出演者向け案内。令和9年2月7日（日）本番、1月31日（日）虻田中学校で合同練習。" />
+<meta property="og:title" content="産地直奏 うまいものコンサート'27｜開催案内" />
+<meta property="og:description" content="令和9年2月7日（日）本番／1月31日（日）虻田中学校で合同練習。出演者向けの最新情報はこのページで。" />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#f6e7cf" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  /* 色はここに集約（産直市場の木箱・柿・味噌・若菜） */
+  :root {
+    --paper: #fffaf1;
+    --cream: #fbf1df;
+    --kraft: #f6e7cf;
+    --white: #ffffff;
+    --brown: #4a2f1a;
+    --ink: #3d3128;
+    --sub: #75665a;
+    --mute: #a0948a;
+    --line: #eadfcd;
+    --kaki: #e0662a;
+    --kaki-dk: #b84a14;
+    --kaki-pale: #fde9dc;
+    --leaf: #4f8a3a;
+    --leaf-pale: #eaf4e3;
+    --red: #c8322f;
+    --red-pale: #fdecea;
+    --line-green: #06c755;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 12px; }
+  body { margin: 0; background: var(--kraft); color: var(--ink); font-family: 'Zen Kaku Gothic New', sans-serif; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { margin: 0; font-family: 'Zen Maru Gothic', sans-serif; color: var(--brown); }
+  a { color: var(--kaki-dk); }
+  b.em { color: var(--kaki-dk); }
+  .wrap { min-height: 100vh; display: flex; justify-content: center; }
+  .page { width: 100%; max-width: 560px; background: var(--white); box-shadow: 0 0 60px rgba(120,80,30,.16); }
+  .sec { padding: 36px 24px; display: flex; flex-direction: column; gap: 18px; }
+  .sec.cream { background: var(--cream); }
+  .sec.paper { background: var(--paper); }
+  .rule { display: flex; align-items: center; gap: 10px; }
+  .rule::before { content: ""; width: 12px; height: 12px; background: var(--leaf); border-radius: 0 70% 0 70%; transform: rotate(-12deg); flex: none; }
+  .rule::after { content: ""; flex: 1; height: 2px; background: repeating-linear-gradient(90deg, var(--line) 0 6px, transparent 6px 10px); }
+  .rule h2 { font-size: 21px; font-weight: 900; letter-spacing: .06em; }
+  .body { font-size: 15px; line-height: 1.95; text-wrap: pretty; }
+  .note { font-size: 13px; line-height: 1.85; color: var(--sub); }
+  .tbd { display: inline-block; padding: 1px 9px; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--sub); background: var(--cream); border: 1px dashed var(--mute); border-radius: 3px; vertical-align: 1px; }
+
+  /* ヒーロー（ポスターができたら画像に差し替える） */
+  .hero { position: relative; overflow: hidden; padding: 40px 24px 34px; text-align: center; background:
+      radial-gradient(circle at 12% 18%, rgba(224,102,42,.16) 0 46px, transparent 47px),
+      radial-gradient(circle at 90% 76%, rgba(79,138,58,.16) 0 58px, transparent 59px),
+      linear-gradient(180deg, #fff3e2 0%, var(--paper) 100%); border-bottom: 1px solid var(--line); }
+  .hero-k { display: inline-block; padding: 4px 16px; font-family: 'Zen Maru Gothic', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: .4em; color: #fff; background: var(--leaf); border-radius: 999px; }
+  .hero h1 { margin-top: 14px; font-size: clamp(34px, 10.5vw, 52px); font-weight: 900; line-height: 1.15; letter-spacing: .02em; }
+  .hero h1 span { display: block; font-size: .56em; letter-spacing: .12em; color: var(--kaki); }
+  .hero-yr { margin-left: .3em; font-size: 1.25em; font-weight: 900; color: var(--leaf); letter-spacing: 0; }
+  .hero-date { margin-top: 16px; font-family: 'Zen Maru Gothic', sans-serif; font-size: 18px; font-weight: 700; color: var(--brown); }
+  .hero-date small { display: block; margin-top: 4px; font-size: 13px; font-weight: 500; color: var(--sub); }
+  .hero-notes { position: absolute; font-size: 30px; color: rgba(184,74,20,.22); pointer-events: none; }
+
+  /* お知らせ（状態バナー） */
+  .status { margin: 0; padding: 16px 20px; display: flex; gap: 12px; align-items: flex-start; border-bottom: 1px solid var(--line); }
+  .status-b { flex: none; padding: 4px 10px; font-size: 12px; font-weight: 700; letter-spacing: .08em; color: #fff; border-radius: 3px; }
+  .status-t { font-size: 16px; font-weight: 700; line-height: 1.6; color: var(--brown); }
+  .status-s { font-size: 13px; line-height: 1.8; color: var(--sub); margin-top: 2px; }
+  .status.normal { background: var(--leaf-pale); } .status.normal .status-b { background: var(--leaf); }
+  .status.caution { background: #fff6d8; } .status.caution .status-b { background: #c98a00; }
+  .status.cancel { background: var(--red-pale); border-bottom: 2px solid var(--red); } .status.cancel .status-b { background: var(--red); } .status.cancel .status-t { color: var(--red); font-size: 18px; }
+
+  /* お知らせ一覧 */
+  .news { list-style: none; margin: 0; padding: 0; }
+  .news li { display: grid; grid-template-columns: 52px 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.75; }
+  .news li:last-child { border-bottom: none; }
+  .news time { font-size: 13px; font-weight: 700; color: var(--kaki-dk); font-variant-numeric: tabular-nums; }
+
+  /* 本番まで */
+  .cdsec { padding: 26px 24px; background: var(--paper); border-bottom: 1px solid var(--line); }
+  .cd-k { font-size: 12px; letter-spacing: .22em; color: var(--sub); text-align: center; margin-bottom: 14px; }
+  .cd { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .cd div { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 6px; background: var(--white); border: 1px solid var(--line); border-radius: 10px; }
+  .cd b { font-family: 'Zen Maru Gothic', sans-serif; font-size: 40px; line-height: 1; font-weight: 900; color: var(--kaki-dk); font-variant-numeric: tabular-nums; }
+  .cd small { font-size: 12px; color: var(--sub); }
+
+  /* 開催概要 */
+  .row { display: grid; grid-template-columns: 76px 1fr; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .row:last-child { border-bottom: none; }
+  .row dt { font-size: 13px; color: var(--mute); padding-top: 3px; }
+  .row dd { margin: 0; font-size: 16px; line-height: 1.7; color: var(--brown); }
+  .row dd small { display: block; font-size: 13px; color: var(--sub); }
+
+  /* 日程 */
+  .sched { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+  .sch { display: grid; grid-template-columns: 62px 1fr; gap: 14px; padding: 16px; background: var(--white); border: 1px solid var(--line); border-radius: 10px; }
+  .sch-d { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 8px 0; background: var(--cream); border-radius: 8px; }
+  .sch-d b { font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px; font-weight: 900; line-height: 1.1; color: var(--brown); font-variant-numeric: tabular-nums; }
+  .sch-d span { font-size: 11px; font-weight: 700; color: var(--red); }
+  .sch-tag { display: inline-block; margin-bottom: 4px; padding: 2px 9px; font-size: 11px; font-weight: 700; letter-spacing: .1em; color: #fff; background: var(--leaf); border-radius: 2px; }
+  .sch.day .sch-tag { background: var(--kaki); }
+  .sch.day { border: 2px solid rgba(224,102,42,.55); }
+  .sch-t { font-size: 16px; font-weight: 700; line-height: 1.6; color: var(--brown); }
+  .sch-n { font-size: 13.5px; line-height: 1.85; color: var(--ink); margin-top: 3px; }
+  .warn { color: var(--red); font-weight: 700; }
+
+  /* 中止の基準 */
+  .rulebox { padding: 20px 18px; background: var(--white); border: 2px solid var(--red); border-radius: 10px; display: flex; flex-direction: column; gap: 12px; }
+  .rulebox-k { align-self: flex-start; padding: 4px 12px; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #fff; background: var(--red); border-radius: 3px; }
+  .rulebox-m { font-family: 'Zen Maru Gothic', sans-serif; font-size: 19px; font-weight: 900; line-height: 1.6; color: var(--brown); }
+  .rulebox-m em { font-style: normal; color: var(--red); background: linear-gradient(transparent 62%, rgba(200,50,47,.18) 62%); }
+  .steps { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 8px; }
+  .steps li { font-size: 14px; line-height: 1.85; }
+  .steps li::marker { color: var(--red); font-weight: 700; }
+
+  /* 出演団体 */
+  .groups { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .groups li { padding: 11px 12px; font-size: 14px; font-weight: 700; line-height: 1.5; color: var(--brown); background: var(--white); border: 1px solid var(--line); border-radius: 8px; border-left: 4px solid var(--kaki); }
+  .groups li.adult { border-left-color: var(--leaf); }
+  .groups li.wide { grid-column: 1 / -1; font-weight: 500; }
+
+  /* 曲目 */
+  .part { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: var(--white); border: 1px solid var(--line); border-radius: 10px; }
+  .part-k { font-size: 12px; font-weight: 700; letter-spacing: .14em; color: var(--kaki-dk); }
+  .songs { list-style: none; margin: 0; padding: 0; }
+  .song { display: grid; grid-template-columns: 26px 1fr auto; gap: 10px; align-items: center; padding: 11px 0; border-bottom: 1px solid var(--line); }
+  .song:last-child { border-bottom: none; }
+  .song-no { font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px; font-weight: 900; color: var(--kaki); text-align: center; }
+  .song-t { font-size: 15.5px; line-height: 1.55; color: var(--brown); }
+  .song-n { font-size: 12.5px; color: var(--sub); margin-top: 2px; }
+  .yt { display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; font-size: 12.5px; font-weight: 700; color: var(--ink); white-space: nowrap; text-decoration: none; background: var(--white); border: 1px solid #ddd2c2; border-radius: 999px; }
+  .yt:hover { color: #c8102e; border-color: rgba(255,0,51,.5); background: #fff0f2; }
+  .yt i { width: 18px; height: 13px; border-radius: 4px; background: #ff0033; position: relative; flex: none; }
+  .yt i::after { content: ""; position: absolute; left: 7px; top: 3.5px; border-style: solid; border-width: 3px 0 3px 5px; border-color: transparent transparent transparent #fff; }
+  .empty { padding: 22px 16px; text-align: center; font-size: 14px; line-height: 1.8; color: var(--sub); background: var(--white); border: 1.5px dashed #d9cbb6; border-radius: 10px; }
+
+  /* ボタン */
+  .btns { display: flex; flex-direction: column; gap: 10px; }
+  .btn { display: block; text-align: center; padding: 16px; background: linear-gradient(100deg, var(--kaki) 0%, var(--kaki-dk) 100%); color: #fff; font-size: 16px; font-weight: 700; letter-spacing: .04em; text-decoration: none; border-radius: 8px; box-shadow: 0 5px 16px rgba(184,74,20,.22); }
+  .btn:hover { color: #fff; filter: brightness(1.06); }
+  .btn.ghost { background: var(--white); color: var(--kaki-dk); border: 1.5px solid rgba(224,102,42,.5); box-shadow: none; }
+  .btn.off { background: #f1ebe2; color: var(--mute); border: 1.5px dashed #d2c5b3; box-shadow: none; pointer-events: none; }
+  .btn small { display: block; font-size: 12px; font-weight: 500; margin-top: 2px; }
+
+  /* LINE */
+  .line { padding: 36px 24px; background: #eafaf0; border-top: 2px solid var(--line-green); border-bottom: 2px solid var(--line-green); display: flex; flex-direction: column; gap: 16px; }
+  .line-btn { display: block; text-align: center; padding: 18px; background: var(--line-green); color: #fff; font-size: 17px; font-weight: 700; text-decoration: none; border-radius: 8px; }
+  .line-btn.off { background: #d6eadb; color: #6b8a74; pointer-events: none; }
+
+  /* FAQ */
+  .faq { display: flex; flex-direction: column; gap: 6px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .faq:last-child { border-bottom: none; padding-bottom: 0; }
+  .faq .q { font-size: 15.5px; font-weight: 700; line-height: 1.7; color: var(--brown); }
+  .faq .q::before { content: "Q. "; color: var(--kaki); font-family: 'Zen Maru Gothic', sans-serif; font-weight: 900; }
+
+  footer { padding: 24px 24px 40px; background: var(--cream); border-top: 1px solid var(--line); text-align: center; font-size: 12px; line-height: 2; color: var(--sub); }
+</style>
+</head>
+<body>
+<div class="wrap"><div class="page">
+
+  <!-- ポスターができたら、ここを <h1 class="hero-img"><img src="title.jpg" ...></h1> に差し替える -->
+  <header class="hero">
+    <span class="hero-notes" style="left:22px;top:70px">♪</span>
+    <span class="hero-notes" style="right:30px;top:28px">♫</span>
+    <div class="hero-k">産地直奏</div>
+    <h1>うまいもの<span>コンサート<b class="hero-yr">'27</b></span></h1>
+    <div class="hero-date" id="hero-date"></div>
+  </header>
+
+  <div class="status" id="status" role="status"></div>
+
+  <section class="cdsec" id="cdsec">
+    <div class="cd-k">本番まで</div>
+    <div class="cd">
+      <div><b id="cd-practice">—</b><small>合同練習まで（日）</small></div>
+      <div><b id="cd-show">—</b><small>本番まで（日）</small></div>
+    </div>
+  </section>
+
+  <section class="sec" id="news">
+    <div class="rule"><h2>お知らせ</h2></div>
+    <ul class="news" id="news-list"></ul>
+  </section>
+
+  <section class="sec cream" id="gaiyou">
+    <div class="rule"><h2>開催概要</h2></div>
+    <dl style="margin:0" id="gaiyou-list"></dl>
+  </section>
+
+  <section class="sec" id="sched">
+    <div class="rule"><h2>日程</h2></div>
+    <ol class="sched" id="sched-list"></ol>
+    <div class="note">日程・時刻は変更になる場合があります。最新の連絡はこのページと連絡用LINEグループでお知らせします。</div>
+  </section>
+
+  <section class="sec paper" id="chushi">
+    <div class="rule"><h2>中止の基準</h2></div>
+    <div class="body">インフルエンザなどの流行期に開催するため、今年は<b class="em">あらかじめ中止の基準</b>を決めておきます。</div>
+    <div class="rulebox">
+      <div class="rulebox-k">ガイドライン</div>
+      <div class="rulebox-m">出演校のうち <em>2校が欠場</em> となった場合は、演奏会を中止とします。</div>
+      <ol class="steps">
+        <li>学級閉鎖・学年閉鎖・部活動の停止などで出演できなくなった学校は、分かった時点で運営へご連絡ください。</li>
+        <li>欠場が2校になった時点で、中止を決定します。</li>
+        <li>中止が決まったら、<b class="em">このページの一番上</b>と連絡用LINEグループでお知らせします。</li>
+      </ol>
+      <div class="note" id="chushi-note"></div>
+    </div>
+  </section>
+
+  <section class="sec cream" id="dantai">
+    <div class="rule"><h2>出演団体</h2></div>
+    <ul class="groups" id="group-list"></ul>
+    <div class="note" id="group-note"></div>
+  </section>
+
+  <section class="sec" id="kyokumoku">
+    <div class="rule"><h2>曲目</h2></div>
+    <div id="program"></div>
+  </section>
+
+  <section class="sec paper" id="gakufu">
+    <div class="rule"><h2>楽譜・申し込み</h2></div>
+    <div class="body">楽譜は共有フォルダに置きます。<b class="em">各自で印刷してご持参ください。</b></div>
+    <div class="btns" id="link-list"></div>
+  </section>
+
+  <section class="line" id="line">
+    <h2 style="font-size:22px;font-weight:900;line-height:1.5">連絡用 LINEグループ</h2>
+    <div class="body">一般参加の大人の方、各団体の大人の方向けの連絡用グループです。<b style="color:#04843a">中学生の参加はご遠慮ください。</b></div>
+    <div id="line-box"></div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="rule"><h2>よくある質問</h2></div>
+    <div id="faq-list" style="display:flex;flex-direction:column;gap:16px"></div>
+  </section>
+
+  <footer>
+    産地直奏 うまいものコンサート 実行委員会<br />
+    最終更新：<span id="updated"></span>
+  </footer>
+
+</div></div>
+
+<script>
+/* ================================================================
+   ここだけ書きかえればページが更新されます（Claude Code で編集）
+   ・まだ決まっていない所は null か空の配列 [] のままにしておく
+     → ページには「調整中」「準備中」と表示されます
+   ================================================================ */
+var SITE = {
+  updated: '2026-11-30',
+
+  // 状態：'normal'（予定どおり）／'caution'（欠場1校など注意）／'cancel'（中止）
+  status: 'normal',
+  statusTitle: '令和9年2月7日（日）の開催に向けて準備中です',
+  statusText: '曲目・楽譜・申し込み方法は、決まりしだいこのページに載せます。',
+
+  // お知らせ（新しいものを上に）
+  news: [
+    { date: '11/30', text: '案内ページを開設しました。今年は「中止の基準」を最初から決めています。' }
+  ],
+
+  show: {
+    date: '2027-02-07',       // 本番
+    label: '令和9年2月7日（日）',
+    open: '13:00',
+    start: '13:30',
+    venue: '洞爺湖文化センター 大ホール',
+    address: null,
+    map: 'https://www.google.com/maps/place/%E6%B4%9E%E7%88%BA%E6%B9%96%E6%96%87%E5%8C%96%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/@42.5465,140.7628,15z'
+  },
+  practice: {
+    date: '2027-01-31',       // 合同練習
+    label: '令和9年1月31日（日）',
+    time: '9:00〜15:00',
+    venue: '虻田中学校',
+    address: '〒049-5604 洞爺湖町栄町59（虻田小学校の校舎です）',
+    map: 'https://www.google.com/maps/search/?api=1&query=%E6%B4%9E%E7%88%BA%E6%B9%96%E7%94%BA%E7%AB%8B%E8%99%BB%E7%94%B0%E5%B0%8F%E5%AD%A6%E6%A0%A1'
+  },
+
+  // 出演団体（adult:true は一般団体）
+  groups: [],
+  groupNote: '出演団体は確定しだい掲載します。',
+
+  // 曲目：part ごとに songs を並べる。yt は参考音源の YouTube リンク
+  // 例 { name: '第1部　全員合奏', songs: [ { t: '曲名', n: '指揮：〇〇中 〇〇', yt: 'https://www.youtube.com/watch?v=...' } ] }
+  program: [],
+
+  // リンク（url が null のものは「準備中」のボタンになる）
+  links: [
+    { label: '楽譜の共有フォルダ（Google ドライブ）', url: null },
+    { label: '参加者名簿（各団体の方）', url: null },
+    { label: '参加申し込みフォーム（一般の有志の方）', url: null },
+    { label: 'パート希望調査', url: null }
+  ],
+  line: null,                 // LINEグループの招待リンク
+
+  faq: [
+    { q: 'インフルエンザなどで学校が出られなくなったら？', a: 'まず運営にご連絡ください。出演校のうち2校が欠場となった場合は、演奏会を中止とします（上の「中止の基準」をご覧ください）。' },
+    { q: '合同練習の会場は昨年と同じですか？', a: '同じ虻田中学校ですが、<b class="em">虻田中学校は現在、虻田小学校の校舎に移っています（洞爺湖町栄町59）。</b>昨年の場所とは違いますので、<a href="#sched">日程</a>の地図をご確認のうえお越しください。' },
+    { q: '楽譜はもらえますか？', a: '共有フォルダに置きますので、各自で印刷してご持参ください。' }
+  ]
+};
+</script>
+
+<script>
+(function () {
+  var S = SITE;
+  var $ = function (id) { return document.getElementById(id); };
+  var TBD = '<span class="tbd">調整中</span>';
+  var val = function (v) { return v ? v : TBD; };
+  var badge = { normal: '開催予定', caution: '注意', cancel: '中止' };
+
+  // 状態バナー
+  var st = $('status');
+  st.className = 'status ' + S.status;
+  st.innerHTML = '<span class="status-b">' + badge[S.status] + '</span><div><div class="status-t">' + S.statusTitle + '</div>' +
+    (S.statusText ? '<div class="status-s">' + S.statusText + '</div>' : '') + '</div>';
+
+  $('hero-date').innerHTML = S.show.label + '　本番' + '<small>合同練習　' + S.practice.label + '／' + S.practice.venue + '</small>';
+
+  // カウントダウン（日数だけ。中止のときは隠す）
+  function daysTo(d) { var t = new Date(d + 'T00:00:00+09:00').getTime(); return Math.ceil((t - Date.now()) / 86400000); }
+  if (S.status === 'cancel') { $('cdsec').style.display = 'none'; }
+  else {
+    var p = daysTo(S.practice.date), s = daysTo(S.show.date);
+    $('cd-practice').textContent = p > 0 ? p : (p === 0 ? '今日' : '終了');
+    $('cd-show').textContent = s > 0 ? s : (s === 0 ? '今日' : '終了');
+  }
+
+  $('news-list').innerHTML = S.news.map(function (n) { return '<li><time>' + n.date + '</time><div>' + n.text + '</div></li>'; }).join('');
+
+  var mapLink = function (o) { return o.map ? '<small><a href="' + o.map + '" target="_blank" rel="noopener">地図（Googleマップ）を開く</a></small>' : ''; };
+  var time = (S.show.open || S.show.start) ? (S.show.open ? S.show.open + ' 開場' : '') + (S.show.start ? '　／　' + S.show.start + ' 開演' : '') : TBD;
+  $('gaiyou-list').innerHTML = [
+    ['本　番', S.show.label],
+    ['時　間', time],
+    ['会　場', val(S.show.venue) + (S.show.address ? '<small>' + S.show.address + '</small>' : '') + mapLink(S.show)],
+    ['合同練習', S.practice.label + '<small>' + S.practice.venue + '</small>']
+  ].map(function (r) { return '<div class="row"><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>'; }).join('');
+
+  function md(iso) { var d = new Date(iso + 'T00:00:00+09:00'); return (d.getMonth() + 1) + '/' + d.getDate(); }
+  var wd = function (iso) { return '日月火水木金土'[new Date(iso + 'T00:00:00+09:00').getDay()]; };
+  $('sched-list').innerHTML =
+    '<li class="sch"><div class="sch-d"><b>' + md(S.practice.date) + '</b><span>' + wd(S.practice.date) + '</span></div><div>' +
+      '<span class="sch-tag">合同練習（1日）</span>' +
+      '<div class="sch-t">' + S.practice.venue + '　' + (S.practice.time || TBD) + '</div>' +
+      '<div class="sch-n"><span class="warn">※ 昨年と住所が変わっています。</span><br />住所：' + val(S.practice.address) + (S.practice.map ? '　<a href="' + S.practice.map + '" target="_blank" rel="noopener">地図</a>' : '') + '</div>' +
+    '</div></li>' +
+    '<li class="sch day"><div class="sch-d"><b>' + md(S.show.date) + '</b><span>' + wd(S.show.date) + '</span></div><div>' +
+      '<span class="sch-tag">本番</span>' +
+      '<div class="sch-t">' + val(S.show.venue) + '</div>' +
+      '<div class="sch-n">開演：' + (S.show.start || TBD) + '　／　集合時刻・当日の流れは決まりしだい掲載します。</div>' +
+    '</div></li>';
+
+  if (S.status === 'cancel') $('chushi-note').innerHTML = '<span class="warn">今回は基準に達したため、中止となりました。</span>';
+
+  $('group-list').innerHTML = S.groups.length
+    ? S.groups.map(function (g) { return '<li class="' + (g.adult ? 'adult' : '') + (g.wide ? ' wide' : '') + '">' + g.name + '</li>'; }).join('')
+    : '<li class="wide" style="border-left-color:var(--mute);color:var(--sub)">確定しだい掲載します</li>';
+  $('group-note').textContent = S.groups.length ? S.groupNote : '';
+
+  $('program').innerHTML = S.program.length
+    ? '<div style="display:flex;flex-direction:column;gap:12px">' + S.program.map(function (pt) {
+        return '<div class="part"><div class="part-k">' + pt.name + '</div><ol class="songs">' + pt.songs.map(function (s, i) {
+          return '<li class="song"><span class="song-no">' + (pt.mark || (i + 1)) + '</span><div><div class="song-t">' + s.t + '</div>' +
+            (s.n ? '<div class="song-n">' + s.n + '</div>' : '') + '</div>' +
+            (s.yt ? '<a class="yt" href="' + s.yt + '" target="_blank" rel="noopener" aria-label="' + s.t + ' の参考音源"><i></i>参考音源</a>' : '<span></span>') + '</li>';
+        }).join('') + '</ol></div>';
+      }).join('') + '</div>'
+    : '<div class="empty">曲目・参考音源は決まりしだい掲載します。<br />楽譜も同時に共有フォルダへ置きます。</div>';
+
+  $('link-list').innerHTML = S.links.map(function (l) {
+    return l.url ? '<a class="btn ghost" href="' + l.url + '" target="_blank" rel="noopener">' + l.label + '</a>'
+                 : '<span class="btn off">' + l.label + '<small>準備中</small></span>';
+  }).join('');
+
+  $('line-box').innerHTML = S.line
+    ? '<a class="line-btn" href="' + S.line + '" target="_blank" rel="noopener">▶ 連絡用LINEグループに参加する</a>'
+    : '<span class="line-btn off">今年のグループは準備中です</span>';
+
+  $('faq-list').innerHTML = S.faq.map(function (f) { return '<div class="faq"><div class="q">' + f.q + '</div><div class="body">' + f.a + '</div></div>'; }).join('');
+
+  $('updated').textContent = S.updated.replace(/-/g, '/');
+})();
+</script>
+</body>
+</html>
