@@ -265,6 +265,7 @@ var SITE = {
 
   // お知らせ（新しいものを上に）
   news: [
+    { date: '11/30', text: '連絡用LINEグループ・楽譜フォルダ・参加者一覧のリンクを載せました。' },
     { date: '11/30', text: '案内ページを開設しました。今年は「中止の基準」を最初から決めています。' }
   ],
 
@@ -296,12 +297,12 @@ var SITE = {
 
   // リンク（url が null のものは「準備中」のボタンになる）
   links: [
-    { label: '楽譜の共有フォルダ（Google ドライブ）', url: null },
-    { label: '参加者名簿（各団体の方）', url: null },
+    { label: '楽譜の共有フォルダ（Google ドライブ）', url: 'https://drive.google.com/drive/folders/1xrnW1zjAgU3ADx4j_KznW5uW33HTUkDB?usp=sharing' },
+    { label: '参加者一覧（名簿）', url: 'https://docs.google.com/spreadsheets/d/12f0AS57Ri_J3zq1tMTcYfJhZQNar_MZwIdb_irAaiag/edit?usp=sharing' },
     { label: '参加申し込みフォーム（一般の有志の方）', url: null },
     { label: 'パート希望調査', url: null }
   ],
-  line: null,                 // LINEグループの招待リンク
+  line: 'https://line.me/ti/g/ux3xufJu6X',   // LINEグループの招待リンク
 
   faq: [
     { q: 'インフルエンザなどで学校が出られなくなったら？', a: 'まず運営にご連絡ください。出演校のうち2校が欠場となった場合は、演奏会を中止とします（上の「中止の基準」をご覧ください）。' },
